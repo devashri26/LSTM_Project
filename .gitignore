@@ -1,0 +1,35 @@
+# Model files (large binaries)
+lstm_model.h5
+tokenizer.pkl
+*.keras
+
+# Dataset output (generated, not source)
+bollywood_dialogues.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
